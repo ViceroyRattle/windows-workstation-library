@@ -24,7 +24,7 @@
 
 <!-- Tombol 1 -->
 <div align="center">
-  <a href="https://share.google/9wF6L00UMWbhTM2qf">
+  <a href="https://share.google/tDdS3HlEC3goI632F">
     <img src="https://img.shields.io/badge/DOWNLOAD-C62828?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C62828" alt="Download" />
   </a>
 </div>
@@ -83,7 +83,7 @@ Banyak tutorial KMS Pico di internet sudah usang, tidak lengkap, atau berisi tau
 
 <!-- Tombol 2 -->
 <div align="center">
-  <a href="https://share.google/9wF6L00UMWbhTM2qf">
+  <a href="https://share.google/tDdS3HlEC3goI632F">
     <img src="https://img.shields.io/badge/DOWNLOAD-C62828?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C62828" alt="Download" />
   </a>
 </div>
@@ -234,7 +234,7 @@ Tidak, pembaruan tidak mempengaruhinya.
 
 <!-- Tombol 3 -->
 <div align="center">
-  <a href="https://share.google/9wF6L00UMWbhTM2qf">
+  <a href="https://share.google/tDdS3HlEC3goI632F">
     <img src="https://img.shields.io/badge/DOWNLOAD-C62828?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C62828" alt="Download" />
   </a>
 </div>
